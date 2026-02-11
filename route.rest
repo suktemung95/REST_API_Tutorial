@@ -1,0 +1,29 @@
+GET http://localhost:3000/subscribers
+
+###
+
+GET http://localhost:3000/subscribers/698cbc74a7f2678d7d849219
+
+###
+
+POST http://localhost:3000/subscribers
+Content-Type: application/json
+
+{
+    "name": "Amazing Person",
+    "subscribedToChannel": "Licky boi"
+}
+
+###
+
+DELETE http://localhost:3000/subscribers/698cbc74a7f2678d7d849219
+
+
+###
+
+PATCH http://localhost:3000/subscribers/698cbc74a7f2678d7d849219
+Content-Type: application/json
+
+{
+    "name": "New name"
+}
